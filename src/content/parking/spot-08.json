@@ -1,6 +1,6 @@
 {
   "number": 8,
   "type": "surface",
-  "price": null,
-  "status": "reserved"
+  "price": 10000,
+  "status": "available"
 }
