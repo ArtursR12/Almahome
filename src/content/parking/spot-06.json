@@ -1,8 +1,6 @@
 {
   "number": 6,
   "type": "surface",
-  "price": null,
-  "status": "sold",
-  "buyer_name": "Maija Dzirgause",
-  "buyer_notes": "Dz.23"
+  "price": 8000,
+  "status": "available"
 }
